@@ -1,0 +1,33 @@
+{
+  "name": "cocos_system_tool",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "bin": {
+    "cocos-agent": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc && copyfiles -u 1 \"src/templates/**/*\" dist",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.3",
+    "dotenv": "^17.4.2",
+    "fs-extra": "^11.3.4",
+    "inquirer": "^8.2.7"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/inquirer": "^8.2.12",
+    "@types/node": "^25.6.0",
+    "copyfiles": "^2.4.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
